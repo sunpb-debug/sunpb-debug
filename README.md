@@ -27,7 +27,7 @@
   <a href="https://github.com/sunpb-debug/Luma"><strong>查看 Luma →</strong></a>
 </p>
 
-最近还在写 [从 C / C++ 学 Python](https://github.com/sunpb-debug/python-c-cpp-notes)：15 篇逐集笔记、5 个三语言专题、15 个可运行对照程序。
+
 
 <p align="center"><sub>02 — iOS LAB</sub></p>
 <h2 align="center">想深入探索的 iOS 问题</h2>
