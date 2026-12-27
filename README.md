@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/hero-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/hero-light.png">
-  <img src="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/hero-light.png" alt="Hi, I'm sundebug (@sunpb-debug) — iOS Explorer &amp; Tinkerer. 把好奇心，做成作品。" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/hero-dark.webp">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/hero-light.webp">
+  <img src="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/hero-light.webp" alt="Hi, I'm sundebug (@sunpb-debug) — iOS Explorer &amp; Tinkerer. 把好奇心，做成作品。" width="100%">
 </picture>
 
 <p align="center">
