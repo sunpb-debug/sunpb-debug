@@ -4,8 +4,9 @@
   <img src="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/hero-light.webp" alt="Hi, I'm sundebug (@sunpb-debug) — iOS Explorer &amp; Tinkerer. 把好奇心，做成作品。" width="100%">
 </picture>
 
+<h1 align="center">👋 你好，我是 sunpb-debug</h1>
+
 <p align="center">
-  你好，我是 <strong>sunpb-debug</strong>。<br>
   <strong>iOS 开发</strong> · 喜欢把新点子写成能在手机上跑起来的小实验。<br>
   爱折腾新东西，也爱 Apple 生态里那些恰到好处的细节。
 </p>
