@@ -21,7 +21,7 @@ Next, I want to try running models on my iPhone with <a href="https://developer.
       <img src="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/inktap-light.svg" alt="InkTap" width="18%" align="right">
     </picture>
   </a>
-  <a href="https://github.com/sunpb-debug/InkTap"><strong>InkTap ↗</strong></a>　<sub>macOS / AppKit</sub><br><br>
+  <a href="https://github.com/sunpb-debug/InkTap"><strong>InkTap ↗</strong></a> <sub>macOS / AppKit</sub><br><br>
   Capture part of your screen, then use the trackpad to draw circles and arrows on the screenshot.<br>
   It’s still experimental. Strokes sometimes break up as you write.
 </p>
@@ -35,7 +35,7 @@ Next, I want to try running models on my iPhone with <a href="https://developer.
       <img src="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/luma-light.svg" alt="Luma" width="18%" align="right">
     </picture>
   </a>
-  <a href="https://github.com/sunpb-debug/Luma"><strong>Luma ↗</strong></a>　<sub>iOS 17+ / Swift</sub><br><br>
+  <a href="https://github.com/sunpb-debug/Luma"><strong>Luma ↗</strong></a> <sub>iOS 17+ / Swift</sub><br><br>
   Select 1 to 3 seconds of video, choose a cover frame, and add music.<br>
   Luma turns it into a Live Photo right on your iPhone.
 </p>
@@ -49,7 +49,7 @@ Next, I want to try running models on my iPhone with <a href="https://developer.
       <img src="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/boring-notch-plus-light.svg" alt="Boring Notch Plus" width="18%" align="right">
     </picture>
   </a>
-  <a href="https://github.com/sunpb-debug/Boring-Notch-Plus"><strong>Boring Notch Plus ↗</strong></a>　<sub>macOS / SwiftUI</sub><br><br>
+  <a href="https://github.com/sunpb-debug/Boring-Notch-Plus"><strong>Boring Notch Plus ↗</strong></a> <sub>macOS / SwiftUI</sub><br><br>
   Built on <a href="https://github.com/TheBoredTeam/boring.notch">Boring Notch</a>, this turns your MacBook’s notch into a little black cat that blinks.<br>
   Set a timer, check notifications, or pin the panel to keep it open.
 </p>
@@ -100,5 +100,5 @@ Next, I want to try running models on my iPhone with <a href="https://developer.
 </p>
 
 <p>
-  <a href="https://github.com/sunpb-debug?tab=repositories">All repositories</a>　 /　 <a href="https://github.com/sunpb-debug/InkTap/issues/new?template=device-report.yml">Share InkTap feedback</a>　 /　 <a href="https://github.com/sunpb-debug/sunpb-debug/issues/new">Share an idea</a>
+  <a href="https://github.com/sunpb-debug?tab=repositories">All repos</a> · <a href="https://github.com/sunpb-debug/InkTap/issues/new?template=device-report.yml">InkTap feedback</a> · <a href="https://github.com/sunpb-debug/sunpb-debug/issues/new">Ideas</a>
 </p>
