@@ -5,11 +5,12 @@
   </picture>
 </p>
 
-<p>
-  我用 <strong>Swift</strong> 和 <strong>Objective-C</strong> 做 iOS 与 macOS 应用，尤其喜欢琢磨手势和动画。
-</p>
+<h3><code>01</code> · About</h3>
 
-<hr>
+<p>我在学习 <strong>iOS 原生开发</strong>，喜欢琢磨手势和动画。<br>
+接下来想深入了解 <a href="https://developer.apple.com/documentation/coreml">Core ML</a> 和 <a href="https://developer.apple.com/documentation/coreai">Core AI</a>，试试让模型直接在 iPhone 上运行。</p>
+
+<h3><code>02</code> · Projects</h3>
 
 <p>
   <a href="https://github.com/sunpb-debug/InkTap">
@@ -37,9 +38,28 @@
   直接在 iPhone 上生成实况照片。
 </p>
 
-<hr>
+<h3><code>03</code> · Tech Stack</h3>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/languages-dark.svg">
+  <img src="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/languages-light.svg" width="400" alt="C、C++、Python、Objective-C（OC）、Swift">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/tools-dark.svg">
+  <img src="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/tools-light.svg" width="320" alt="Xcode、UIKit、SwiftUI、AppKit">
+</picture>
+</p>
+
+<h3><code>04</code> · GitHub Overview</h3>
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/profile-data/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/profile-data/snake-light.svg" width="100%" alt="近 26 周的 GitHub 贡献日历，蓝色贪吃蛇依次经过有贡献的日期">
+</picture>
+</p>
 
 <p>
   <a href="https://github.com/sunpb-debug?tab=repositories">全部仓库</a>　 /　 <a href="https://github.com/sunpb-debug/InkTap/issues/new?template=device-report.yml">分享点墨实测</a>　 /　 <a href="https://github.com/sunpb-debug/sunpb-debug/issues/new">聊聊想法</a>
 </p>
-
