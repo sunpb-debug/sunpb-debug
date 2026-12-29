@@ -1,3 +1,5 @@
+<p align="right"><strong>简体中文</strong> · <a href="https://github.com/sunpb-debug/sunpb-debug/blob/main/README.en.md">English</a></p>
+
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/wave-dark.svg">

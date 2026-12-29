@@ -82,7 +82,7 @@ def route(grid):
     return path
 
 
-def render(rows, mode):
+def render(rows, mode, language='zh'):
     start,end,grid=calendar(rows)
     bg,bg2,fg,dim,accent,dots,body=PALETTES[mode]
     total=sum(n for n,_ in grid.values())
@@ -128,6 +128,12 @@ def render(rows, mode):
                 headings.append(text(pos(x,0)[0]-9,39,16,500,dim,month))
         previous=month
     legend=''.join(f'<rect x="{38+i*25}" y="195" width="18" height="18" rx="4" fill="#{c}"/>' for i,c in enumerate(dots))
+    if language == 'en':
+        heading = f'Last {WEEKS} weeks'
+        active = f"{days} active day" if days == 1 else f"{days} active days"
+    else:
+        heading = f'近 {WEEKS} 周的贡献'
+        active = f'{days} 个活跃日'
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 256" width="960" height="256" role="img" aria-label="{label}" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif">
 <title>{label}</title>
 <defs>
@@ -138,9 +144,9 @@ def render(rows, mode):
 @media(prefers-reduced-motion:reduce){{.motion{{animation:none!important}}.snake{{display:none}}}}
 </style>
 <rect width="960" height="256" rx="18" fill="url(#sky)"/>
-{text(36,53,19,500,dim,'近 26 周的贡献')}
+{text(36,53,19,500,dim,heading)}
 {text(33,127,66,650,fg,str(total))}
-{text(37,164,20,500,accent,f'{days} 个活跃日')}
+{text(37,164,20,500,accent,active)}
 {legend}
 <path d="M249 38V218" stroke="#{dots[0]}" stroke-width="1.5"/>
 {''.join(headings)}
@@ -155,3 +161,4 @@ if __name__ == '__main__':
     out.mkdir(exist_ok=True)
     for mode in PALETTES:
         (out/f'snake-{mode}.svg').write_text(render(rows,mode),encoding='utf-8')
+        (out/f'snake-en-{mode}.svg').write_text(render(rows,mode,'en'),encoding='utf-8')
