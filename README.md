@@ -38,6 +38,20 @@
   直接在 iPhone 上生成实况照片。
 </p>
 
+<hr>
+
+<p>
+  <a href="https://github.com/sunpb-debug/Boring-Notch-Plus">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/boring-notch-plus-dark.svg">
+      <img src="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/boring-notch-plus-light.svg" alt="Boring Notch Plus · 刘海黑猫" width="18%" align="right">
+    </picture>
+  </a>
+  <a href="https://github.com/sunpb-debug/Boring-Notch-Plus"><strong>Boring Notch Plus · 刘海黑猫 ↗</strong></a>　<sub>macOS　/　SwiftUI</sub><br><br>
+  基于 <a href="https://github.com/TheBoredTeam/boring.notch">Boring Notch</a>，让 MacBook 的刘海变成一只会眨眼的黑猫。<br>
+  在刘海上设倒计时、看消息提醒，也能把面板固定住。
+</p>
+
 <h3><code>03</code> · Tech Stack</h3>
 
 <p align="center">
