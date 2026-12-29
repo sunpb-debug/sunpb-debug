@@ -54,18 +54,45 @@
 
 <h3><code>03</code> · Tech Stack</h3>
 
+<p>从 <strong>C 和 C++</strong> 学起，现在一边学 Objective-C，一边用 Swift 写些小工具。</p>
+
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/languages-dark.svg">
-  <img src="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/languages-light.svg" width="400" alt="C、C++、Python、Objective-C（OC）、Swift">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/foundation-dark.svg">
+  <img src="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/foundation-light.svg" width="240" alt="编程基础 · C、C++、Python">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/tools-dark.svg">
-  <img src="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/tools-light.svg" width="320" alt="Xcode、UIKit、SwiftUI、AppKit">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/apple-dark.svg">
+  <img src="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/apple-light.svg" width="240" alt="Apple 开发 · Objective-C、Swift、Xcode">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/ui-dark.svg">
+  <img src="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/ui-light.svg" width="240" alt="界面框架 · UIKit、SwiftUI、AppKit">
 </picture>
 </p>
 
-<h3><code>04</code> · GitHub Overview</h3>
+<h3><code>04</code> · AI Agents</h3>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/agent-codex-dark.svg">
+  <img src="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/agent-codex-light.svg" width="248" alt="Codex · OpenAI">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/agent-antigravity-dark.svg">
+  <img src="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/agent-antigravity-light.svg" width="248" alt="Antigravity · Google">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/agent-deepseek-dark.svg">
+  <img src="https://raw.githubusercontent.com/sunpb-debug/sunpb-debug/main/assets/agent-deepseek-light.svg" width="248" alt="DSH · DeepSeek Harness">
+</picture>
+</p>
+
+<p><strong>手指还没抬起来，线怎么就断了？</strong><br>
+写「点墨」碰到这种问题，我会让 AI 帮我顺着触控板事件往下查。<br>
+改完再画几圈，手感还得自己试。</p>
+
+<h3><code>05</code> · GitHub Overview</h3>
 
 <p>
 <picture>

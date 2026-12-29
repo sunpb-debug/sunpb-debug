@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 206" width="248" height="206" role="img" aria-label="DSH · DeepSeek Harness" font-family="-apple-system,BlinkMacSystemFont,Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif">
+<title>DSH · DeepSeek Harness</title>
+<!-- Icon adapted from https://github.com/lobehub/lobe-icons
+MIT License
+
+Copyright (c) 2023 LobeHub
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<defs>
+<clipPath id="frame"><rect x="4" y="3" width="240" height="200" rx="19"/></clipPath>
+<linearGradient id="sky" x1="0" y1="0" x2=".25" y2="1">
+<stop stop-color="#041f39"/><stop offset=".56" stop-color="#041f39"/><stop offset="1" stop-color="#0d1933"/></linearGradient>
+<radialGradient id="aura"><stop stop-color="#00b9ee" stop-opacity="0.78"/><stop offset="1" stop-color="#00b9ee" stop-opacity="0"/></radialGradient>
+<radialGradient id="shadow"><stop stop-color="#00b9ee" stop-opacity=".58"/><stop offset="1" stop-color="#009de6" stop-opacity="0"/></radialGradient>
+<linearGradient id="face" x1=".22" y1="0" x2=".72" y2="1"><stop stop-color="#71f3ff"/><stop offset=".43" stop-color="#00b9ee"/><stop offset="1" stop-color="#0952c9"/></linearGradient>
+<linearGradient id="rim" x1="0" y1="0" x2=".54" y2="1"><stop stop-color="#fff"/><stop offset=".5" stop-color="#68efff"/><stop offset="1" stop-color="#009de6"/></linearGradient>
+<linearGradient id="gloss" x2="0" y2="1"><stop stop-color="white" stop-opacity=".55"/><stop offset="1" stop-color="white" stop-opacity=".04"/></linearGradient>
+<pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".8" fill="#68efff" opacity=".22"/></pattern>
+</defs>
+<style>
+@keyframes hover {0%,100%{transform:translateY(2px)}50%{transform:translateY(-5px)}}
+@keyframes shine {0%,100%{opacity:.18}50%{opacity:1}}
+@keyframes flow {to{stroke-dashoffset:-260}}
+@keyframes ring {0%{transform:scale(.6);opacity:0}30%{opacity:.7}100%{transform:scale(1.25);opacity:0}}
+@keyframes rise {from{transform:translateY(6px);opacity:0}50%{opacity:.85}to{transform:translateY(-13px);opacity:0}}
+@keyframes cursor {50%{opacity:0}}
+.float{animation:hover 4.7s ease-in-out -1.6s infinite}
+.star{animation:shine 3s ease-in-out infinite}
+.light{animation:flow 4.8s linear infinite}
+.ring{animation:ring 3.8s ease-out infinite}
+.bubble{animation:rise 3.8s ease-in-out infinite}
+.cursor{animation:cursor 1.6s steps(1) infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#frame)">
+<rect x="4" y="3" width="240" height="200" fill="url(#sky)"/>
+<ellipse cx="124" cy="72" rx="162" ry="115" fill="url(#aura)"/>
+<rect x="0" width="248" height="139" fill="url(#grid)" opacity=".62"/>
+<path fill="none" stroke="#009de6" opacity="0.31" stroke-width=".68" d="M-10 94.0 C51 34.0 82 149.0 142 94.0 S219 57.0 258 62.0"/>
+<path fill="none" stroke="#009de6" opacity="0.31" stroke-width=".68" d="M-10 97.0 C51 40.6 82 148.1 142 95.9 S219 62.3 258 65.5"/>
+<path fill="none" stroke="#009de6" opacity="0.31" stroke-width=".68" d="M-10 100.0 C51 47.1 82 147.3 142 97.7 S219 67.6 258 69.0"/>
+<path fill="none" stroke="#009de6" opacity="0.31" stroke-width=".68" d="M-10 103.0 C51 53.7 82 146.4 142 99.6 S219 72.9 258 72.5"/>
+<path fill="none" stroke="#009de6" opacity="0.31" stroke-width=".68" d="M-10 106.0 C51 60.3 82 145.6 142 101.4 S219 78.1 258 76.0"/>
+<path fill="none" stroke="#009de6" opacity="0.31" stroke-width=".68" d="M-10 109.0 C51 66.9 82 144.7 142 103.3 S219 83.4 258 79.5"/>
+<path fill="none" stroke="#009de6" opacity="0.31" stroke-width=".68" d="M-10 112.0 C51 73.4 82 143.9 142 105.1 S219 88.7 258 83.0"/>
+<path fill="none" stroke="#009de6" opacity="0.31" stroke-width=".68" d="M-10 115.0 C51 80.0 82 143.0 142 107.0 S219 94.0 258 86.5"/>
+<path fill="none" stroke="#009de6" opacity="0.31" stroke-width=".68" d="M-10 118.0 C51 86.6 82 142.1 142 108.9 S219 99.3 258 90.0"/>
+<path fill="none" stroke="#009de6" opacity="0.31" stroke-width=".68" d="M-10 121.0 C51 93.1 82 141.3 142 110.7 S219 104.6 258 93.5"/>
+<path fill="none" stroke="#009de6" opacity="0.31" stroke-width=".68" d="M-10 124.0 C51 99.7 82 140.4 142 112.6 S219 109.9 258 97.0"/>
+<path fill="none" stroke="#009de6" opacity="0.31" stroke-width=".68" d="M-10 127.0 C51 106.3 82 139.6 142 114.4 S219 115.1 258 100.5"/>
+<path fill="none" stroke="#009de6" opacity="0.31" stroke-width=".68" d="M-10 130.0 C51 112.9 82 138.7 142 116.3 S219 120.4 258 104.0"/>
+<path fill="none" stroke="#009de6" opacity="0.31" stroke-width=".68" d="M-10 133.0 C51 119.4 82 137.9 142 118.1 S219 125.7 258 107.5"/>
+<path fill="none" stroke="#009de6" opacity="0.31" stroke-width=".68" d="M-10 136.0 C51 126.0 82 137.0 142 120.0 S219 131.0 258 111.0"/>
+<ellipse cx="124" cy="124" rx="77" ry="15" fill="url(#shadow)"/>
+<g transform="translate(124 125)" fill="none" stroke="#71f3ff" stroke-width=".9">
+<ellipse rx="38" ry="5" opacity=".48"/><ellipse rx="57" ry="9" opacity=".35"/>
+<ellipse class="ring" rx="60" ry="10" style="animation-delay:-1s"/>
+<ellipse class="ring" rx="59" ry="10" style="animation-delay:-2.9s"/></g>
+<circle class="bubble" style="animation-delay:-0.0s" cx="46" cy="72" r="5" stroke="#71f3ff" stroke-width="1.2" fill="url(#gloss)"/><circle class="bubble" style="animation-delay:-0.63s" cx="57" cy="54" r="2.5" stroke="#71f3ff" stroke-width="1.2" fill="url(#gloss)"/><circle class="bubble" style="animation-delay:-1.26s" cx="193" cy="66" r="4" stroke="#71f3ff" stroke-width="1.2" fill="url(#gloss)"/><circle class="bubble" style="animation-delay:-1.8900000000000001s" cx="204" cy="85" r="6" stroke="#71f3ff" stroke-width="1.2" fill="url(#gloss)"/><circle class="bubble" style="animation-delay:-2.52s" cx="62" cy="97" r="3" stroke="#71f3ff" stroke-width="1.2" fill="url(#gloss)"/><circle class="bubble" style="animation-delay:-3.15s" cx="191" cy="43" r="2.5" stroke="#71f3ff" stroke-width="1.2" fill="url(#gloss)"/><g transform="translate(66 29) scale(0.8)"><path class="star" style="animation-delay:-0.0s" fill="#68efff" d="M0-6Q.7-.7 5 0Q.7.7 0 6Q-.7.7-5 0Q-.7-.7 0-6Z"/></g><g transform="translate(179 39) scale(1.0)"><path class="star" style="animation-delay:-0.7s" fill="#68efff" d="M0-6Q.7-.7 5 0Q.7.7 0 6Q-.7.7-5 0Q-.7-.7 0-6Z"/></g><g transform="translate(35 103) scale(0.6)"><path class="star" style="animation-delay:-1.4s" fill="#68efff" d="M0-6Q.7-.7 5 0Q.7.7 0 6Q-.7.7-5 0Q-.7-.7 0-6Z"/></g><g transform="translate(206 107) scale(0.8)"><path class="star" style="animation-delay:-2.0999999999999996s" fill="#68efff" d="M0-6Q.7-.7 5 0Q.7.7 0 6Q-.7.7-5 0Q-.7-.7 0-6Z"/></g><g transform="translate(27 37) scale(0.4)"><path class="star" style="animation-delay:-2.8s" fill="#68efff" d="M0-6Q.7-.7 5 0Q.7.7 0 6Q-.7.7-5 0Q-.7-.7 0-6Z"/></g><g transform="translate(155 19) scale(0.4)"><path class="star" style="animation-delay:-3.5s" fill="#68efff" d="M0-6Q.7-.7 5 0Q.7.7 0 6Q-.7.7-5 0Q-.7-.7 0-6Z"/></g><g class="float"><g transform="translate(124 69) rotate(9)">
+<rect x="-40" y="-36" width="80" height="80" rx="24" fill="#0952c9" opacity=".8"/>
+<rect x="-40" y="-40" width="80" height="80" rx="24" fill="url(#face)" stroke="url(#rim)" stroke-width="1.6"/>
+<rect x="-37" y="-37" width="74" height="74" rx="21" fill="none" stroke="#fff" opacity=".36"/>
+<path d="M-36 1V-15Q-36-36 -15-36H15Q33-36 36-21Q15-2-36 1" fill="url(#gloss)" opacity=".7"/>
+<g transform="translate(-23 -23) scale(1.916667)" fill="white" fill-rule="evenodd"><path d="M23.748 4.482c-.254-.124-.364.113-.512.234-.051.039-.094.09-.137.136-.372.397-.806.657-1.373.626-.829-.046-1.537.214-2.163.848-.133-.782-.575-1.248-1.247-1.548-.352-.156-.708-.311-.955-.65-.172-.241-.219-.51-.305-.774-.055-.16-.11-.323-.293-.35-.2-.031-.278.136-.356.276-.313.572-.434 1.202-.422 1.84.027 1.436.633 2.58 1.838 3.393.137.093.172.187.129.323-.082.28-.18.552-.266.833-.055.179-.137.217-.329.14a5.526 5.526 0 01-1.736-1.18c-.857-.828-1.631-1.742-2.597-2.458a11.365 11.365 0 00-.689-.471c-.985-.957.13-1.743.388-1.836.27-.098.093-.432-.779-.428-.872.004-1.67.295-2.687.684a3.055 3.055 0 01-.465.137 9.597 9.597 0 00-2.883-.102c-1.885.21-3.39 1.102-4.497 2.623C.082 8.606-.231 10.684.152 12.85c.403 2.284 1.569 4.175 3.36 5.653 1.858 1.533 3.997 2.284 6.438 2.14 1.482-.085 3.133-.284 4.994-1.86.47.234.962.327 1.78.397.63.059 1.236-.03 1.705-.128.735-.156.684-.837.419-.961-2.155-1.004-1.682-.595-2.113-.926 1.096-1.296 2.746-2.642 3.392-7.003.05-.347.007-.565 0-.845-.004-.17.035-.237.23-.256a4.173 4.173 0 001.545-.475c1.396-.763 1.96-2.015 2.093-3.517.02-.23-.004-.467-.247-.588zM11.581 18c-2.089-1.642-3.102-2.183-3.52-2.16-.392.024-.321.471-.235.763.09.288.207.486.371.739.114.167.192.416-.113.603-.673.416-1.842-.14-1.897-.167-1.361-.802-2.5-1.86-3.301-3.307-.774-1.393-1.224-2.887-1.298-4.482-.02-.386.093-.522.477-.592a4.696 4.696 0 011.529-.039c2.132.312 3.946 1.265 5.468 2.774.868.86 1.525 1.887 2.202 2.891.72 1.066 1.494 2.082 2.48 2.914.348.292.625.514.891.677-.802.09-2.14.11-3.054-.614zm1-6.44a.306.306 0 01.415-.287.302.302 0 01.2.288.306.306 0 01-.31.307.303.303 0 01-.304-.308zm3.11 1.596c-.2.081-.399.151-.59.16a1.245 1.245 0 01-.798-.254c-.274-.23-.47-.358-.552-.758a1.73 1.73 0 01.016-.588c.07-.327-.008-.537-.239-.727-.187-.156-.426-.199-.688-.199a.559.559 0 01-.254-.078c-.11-.054-.2-.19-.114-.358.028-.054.16-.186.192-.21.356-.202.767-.136 1.146.016.352.144.618.408 1.001.782.391.451.462.576.685.914.176.265.336.537.445.848.067.195-.019.354-.25.452z"></path></g></g></g>
+<text x="124" y="163" text-anchor="middle" font-weight="700" font-size="20" letter-spacing="-.55" fill="#f0f7ff">DSH</text>
+<text x="124" y="184" text-anchor="middle" font-size="12.5" font-weight="500" fill="#68efff" opacity=".87">DeepSeek Harness</text>
+</g>
+<rect x="4.5" y="3.5" width="239" height="199" rx="18.5" fill="none" stroke="#009de6" stroke-opacity="0.55"/>
+</svg>

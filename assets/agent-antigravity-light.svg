@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 206" width="248" height="206" role="img" aria-label="Antigravity · Google" font-family="-apple-system,BlinkMacSystemFont,Helvetica Neue,Arial,PingFang SC,Microsoft YaHei,sans-serif">
+<title>Antigravity · Google</title>
+<!-- Icon adapted from https://github.com/lobehub/lobe-icons
+MIT License
+
+Copyright (c) 2023 LobeHub
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<defs>
+<clipPath id="frame"><rect x="4" y="3" width="240" height="200" rx="19"/></clipPath>
+<linearGradient id="sky" x1="0" y1="0" x2=".25" y2="1">
+<stop stop-color="#ebe8ff"/><stop offset=".56" stop-color="#ebe8ff"/><stop offset="1" stop-color="#f4f9ff"/></linearGradient>
+<radialGradient id="aura"><stop stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+<radialGradient id="shadow"><stop stop-color="#3220c3" stop-opacity=".58"/><stop offset="1" stop-color="#8575ff" stop-opacity="0"/></radialGradient>
+<linearGradient id="face" x1=".22" y1="0" x2=".72" y2="1"><stop stop-color="#9bbcff"/><stop offset=".43" stop-color="#706aff"/><stop offset="1" stop-color="#3220c3"/></linearGradient>
+<linearGradient id="rim" x1="0" y1="0" x2=".54" y2="1"><stop stop-color="#fff"/><stop offset=".5" stop-color="#b6b3ff"/><stop offset="1" stop-color="#8575ff"/></linearGradient>
+<linearGradient id="gloss" x2="0" y2="1"><stop stop-color="white" stop-opacity=".55"/><stop offset="1" stop-color="white" stop-opacity=".04"/></linearGradient>
+<pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".8" fill="#3220c3" opacity=".22"/></pattern>
+</defs>
+<style>
+@keyframes hover {0%,100%{transform:translateY(2px)}50%{transform:translateY(-5px)}}
+@keyframes shine {0%,100%{opacity:.18}50%{opacity:1}}
+@keyframes flow {to{stroke-dashoffset:-260}}
+@keyframes ring {0%{transform:scale(.6);opacity:0}30%{opacity:.7}100%{transform:scale(1.25);opacity:0}}
+@keyframes rise {from{transform:translateY(6px);opacity:0}50%{opacity:.85}to{transform:translateY(-13px);opacity:0}}
+@keyframes cursor {50%{opacity:0}}
+.float{animation:hover 4.35s ease-in-out -0.8s infinite}
+.star{animation:shine 3s ease-in-out infinite}
+.light{animation:flow 4.8s linear infinite}
+.ring{animation:ring 3.8s ease-out infinite}
+.bubble{animation:rise 3.8s ease-in-out infinite}
+.cursor{animation:cursor 1.6s steps(1) infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#frame)">
+<rect x="4" y="3" width="240" height="200" fill="url(#sky)"/>
+<ellipse cx="124" cy="72" rx="162" ry="115" fill="url(#aura)"/>
+<rect x="0" width="248" height="139" fill="url(#grid)" opacity=".62"/>
+<path fill="none" stroke="#8575ff" opacity="0.24" stroke-width=".68" d="M-10 92.0 C51 32.0 82 149.0 142 94.0 S219 43.0 258 62.0"/>
+<path fill="none" stroke="#8575ff" opacity="0.24" stroke-width=".68" d="M-10 95.0 C51 38.6 82 148.1 142 95.9 S219 48.3 258 65.5"/>
+<path fill="none" stroke="#8575ff" opacity="0.24" stroke-width=".68" d="M-10 98.0 C51 45.1 82 147.3 142 97.7 S219 53.6 258 69.0"/>
+<path fill="none" stroke="#8575ff" opacity="0.24" stroke-width=".68" d="M-10 101.0 C51 51.7 82 146.4 142 99.6 S219 58.9 258 72.5"/>
+<path fill="none" stroke="#8575ff" opacity="0.24" stroke-width=".68" d="M-10 104.0 C51 58.3 82 145.6 142 101.4 S219 64.1 258 76.0"/>
+<path fill="none" stroke="#8575ff" opacity="0.24" stroke-width=".68" d="M-10 107.0 C51 64.9 82 144.7 142 103.3 S219 69.4 258 79.5"/>
+<path fill="none" stroke="#8575ff" opacity="0.24" stroke-width=".68" d="M-10 110.0 C51 71.4 82 143.9 142 105.1 S219 74.7 258 83.0"/>
+<path fill="none" stroke="#8575ff" opacity="0.24" stroke-width=".68" d="M-10 113.0 C51 78.0 82 143.0 142 107.0 S219 80.0 258 86.5"/>
+<path fill="none" stroke="#8575ff" opacity="0.24" stroke-width=".68" d="M-10 116.0 C51 84.6 82 142.1 142 108.9 S219 85.3 258 90.0"/>
+<path fill="none" stroke="#8575ff" opacity="0.24" stroke-width=".68" d="M-10 119.0 C51 91.1 82 141.3 142 110.7 S219 90.6 258 93.5"/>
+<path fill="none" stroke="#8575ff" opacity="0.24" stroke-width=".68" d="M-10 122.0 C51 97.7 82 140.4 142 112.6 S219 95.9 258 97.0"/>
+<path fill="none" stroke="#8575ff" opacity="0.24" stroke-width=".68" d="M-10 125.0 C51 104.3 82 139.6 142 114.4 S219 101.1 258 100.5"/>
+<path fill="none" stroke="#8575ff" opacity="0.24" stroke-width=".68" d="M-10 128.0 C51 110.9 82 138.7 142 116.3 S219 106.4 258 104.0"/>
+<path fill="none" stroke="#8575ff" opacity="0.24" stroke-width=".68" d="M-10 131.0 C51 117.4 82 137.9 142 118.1 S219 111.7 258 107.5"/>
+<path fill="none" stroke="#8575ff" opacity="0.24" stroke-width=".68" d="M-10 134.0 C51 124.0 82 137.0 142 120.0 S219 117.0 258 111.0"/>
+<ellipse cx="124" cy="124" rx="77" ry="15" fill="url(#shadow)"/>
+<g transform="translate(124 125)" fill="none" stroke="#8575ff" stroke-width=".9">
+<ellipse rx="38" ry="5" opacity=".48"/><ellipse rx="57" ry="9" opacity=".35"/>
+<ellipse class="ring" rx="60" ry="10" style="animation-delay:-1s"/>
+<ellipse class="ring" rx="59" ry="10" style="animation-delay:-2.9s"/></g>
+<g transform="translate(124 73) rotate(-19)" stroke="#3220c3" fill="none">
+<ellipse rx="99" ry="27" stroke-opacity=".48"/><ellipse rx="99" ry="27" pathLength="260" stroke-dasharray="16 244" class="light" stroke-width="2.2" stroke-linecap="round"/>
+<ellipse rx="91" ry="26" transform="rotate(40)" opacity=".26"/><circle cx="93" cy="-9" r="4.5" fill="url(#face)" stroke="white" stroke-width=".75"/></g><g transform="translate(66 29) scale(0.8)"><path class="star" style="animation-delay:-0.0s" fill="#3220c3" d="M0-6Q.7-.7 5 0Q.7.7 0 6Q-.7.7-5 0Q-.7-.7 0-6Z"/></g><g transform="translate(179 39) scale(1.0)"><path class="star" style="animation-delay:-0.7s" fill="#3220c3" d="M0-6Q.7-.7 5 0Q.7.7 0 6Q-.7.7-5 0Q-.7-.7 0-6Z"/></g><g transform="translate(35 103) scale(0.6)"><path class="star" style="animation-delay:-1.4s" fill="#3220c3" d="M0-6Q.7-.7 5 0Q.7.7 0 6Q-.7.7-5 0Q-.7-.7 0-6Z"/></g><g transform="translate(206 107) scale(0.8)"><path class="star" style="animation-delay:-2.0999999999999996s" fill="#3220c3" d="M0-6Q.7-.7 5 0Q.7.7 0 6Q-.7.7-5 0Q-.7-.7 0-6Z"/></g><g transform="translate(27 37) scale(0.4)"><path class="star" style="animation-delay:-2.8s" fill="#3220c3" d="M0-6Q.7-.7 5 0Q.7.7 0 6Q-.7.7-5 0Q-.7-.7 0-6Z"/></g><g transform="translate(155 19) scale(0.4)"><path class="star" style="animation-delay:-3.5s" fill="#3220c3" d="M0-6Q.7-.7 5 0Q.7.7 0 6Q-.7.7-5 0Q-.7-.7 0-6Z"/></g><g class="float"><g transform="translate(124 69) rotate(0)">
+<rect x="-40" y="-36" width="80" height="80" rx="24" fill="#3220c3" opacity=".8"/>
+<rect x="-40" y="-40" width="80" height="80" rx="24" fill="url(#face)" stroke="url(#rim)" stroke-width="1.6"/>
+<rect x="-37" y="-37" width="74" height="74" rx="21" fill="none" stroke="#fff" opacity=".36"/>
+<path d="M-36 1V-15Q-36-36 -15-36H15Q33-36 36-21Q15-2-36 1" fill="url(#gloss)" opacity=".7"/>
+<g transform="translate(-23 -23) scale(1.916667)" fill="white" fill-rule="evenodd"><path d="M21.751 22.607c1.34 1.005 3.35.335 1.508-1.508C17.73 15.74 18.904 1 12.037 1 5.17 1 6.342 15.74.815 21.1c-2.01 2.009.167 2.511 1.507 1.506 5.192-3.517 4.857-9.714 9.715-9.714 4.857 0 4.522 6.197 9.714 9.715z"></path></g></g></g>
+<text x="124" y="163" text-anchor="middle" font-weight="700" font-size="20" letter-spacing="-.55" fill="#352378">Antigravity</text>
+<text x="124" y="184" text-anchor="middle" font-size="12.5" font-weight="500" fill="#352378" opacity=".87">Google</text>
+</g>
+<rect x="4.5" y="3.5" width="239" height="199" rx="18.5" fill="none" stroke="#8575ff" stroke-opacity="0.26"/>
+</svg>
