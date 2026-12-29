@@ -88,9 +88,7 @@
 </picture>
 </p>
 
-<p><strong>手指还没抬起来，线怎么就断了？</strong><br>
-写「点墨」碰到这种问题，我会让 AI 帮我顺着触控板事件往下查。<br>
-改完再画几圈，手感还得自己试。</p>
+
 
 <h3><code>05</code> · GitHub Overview</h3>
 
